@@ -1,0 +1,52 @@
+{% extends "master.html" %}
+
+{% block myApp %}
+<body style="margin:0; font-family: Arial, sans-serif; background-color:#f9f9f9;">
+
+    <!-- Header -->
+    <div style="background-color:#333; color:white; padding:20px; text-align:center;">
+        <h1 style="margin:0;">Our Services</h1>
+        <p style="margin:0;">What we offer to our clients</p>
+    </div>
+
+    <!-- Services Section -->
+    <div style="padding:40px; max-width:1000px; margin:auto;">
+        <h2 style="text-align:center; color:#333;">Our Key Services</h2>
+        <p style="text-align:center; font-size:18px; color:#666; max-width:700px; margin:auto; margin-bottom:40px;">
+            We provide a wide range of high-quality services to help our clients achieve their goals effectively.
+        </p>
+
+        <!-- Services Grid -->
+        <div style="display:flex; gap:20px; justify-content:center; flex-wrap:wrap;">
+
+            <!-- Service 1 -->
+            <div style="flex:1 1 300px; background:white; padding:20px; border-radius:8px; box-shadow:0 0 10px rgba(0,0,0,0.1); text-align:center;">
+                <h3 style="color:#333;">Web Development</h3>
+                <p style="color:#555; font-size:16px; line-height:1.6;">
+                    We build responsive, user-friendly, and modern websites tailored to your business needs.
+                </p>
+            </div>
+
+            <!-- Service 2 -->
+            <div style="flex:1 1 300px; background:white; padding:20px; border-radius:8px; box-shadow:0 0 10px rgba(0,0,0,0.1); text-align:center;">
+                <h3 style="color:#333;">Mobile Apps</h3>
+                <p style="color:#555; font-size:16px; line-height:1.6;">
+                    Our team develops feature-rich mobile applications for both Android and iOS platforms.
+                </p>
+            </div>
+
+            <!-- Service 3 -->
+            <div style="flex:1 1 300px; background:white; padding:20px; border-radius:8px; box-shadow:0 0 10px rgba(0,0,0,0.1); text-align:center;">
+                <h3 style="color:#333;">Digital Marketing</h3>
+                <p style="color:#555; font-size:16px; line-height:1.6;">
+                    We offer SEO, social media management, and online advertising to grow your business.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <br/>
+
+</body>
+{% endblock %}
+        

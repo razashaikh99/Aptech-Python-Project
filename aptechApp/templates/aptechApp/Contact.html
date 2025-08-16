@@ -1,0 +1,39 @@
+{% extends "master.html" %}
+
+{% block myApp %}
+<body style="margin:0; font-family: Arial, sans-serif; background-color:#f2f2f2;">
+
+    <!-- Header -->
+    <div style="background-color:#333; color:white; padding:20px; text-align:center;">
+        <h1 style="margin:0;">Contact Us</h1>
+        <p style="margin:0;">We would love to hear from you</p>
+    </div>
+
+    <!-- Contact Form -->
+    <div style="padding:40px; max-width:600px; margin:auto; background:white; margin-top:40px; border-radius:8px; box-shadow:0 0 10px rgba(0,0,0,0.1);">
+        <h2 style="text-align:center; color:#333;">Get in Touch</h2>
+
+        <form>
+            <label style="display:block; margin-top:15px; font-size:16px; color:#333;">Your Name</label>
+            <input type="text" placeholder="Enter your name" style="width:100%; padding:10px; margin-top:5px; border:1px solid #ccc; border-radius:5px;">
+
+            <label style="display:block; margin-top:15px; font-size:16px; color:#333;">Your Email</label>
+            <input type="email" placeholder="Enter your email" style="width:100%; padding:10px; margin-top:5px; border:1px solid #ccc; border-radius:5px;">
+
+            <label style="display:block; margin-top:15px; font-size:16px; color:#333;">Your Message</label>
+            <textarea placeholder="Write your message" style="width:100%; padding:10px; margin-top:5px; border:1px solid #ccc; border-radius:5px; height:120px;"></textarea>
+
+            <button type="submit" style="margin-top:20px; width:100%; padding:12px; background:#333; color:white; border:none; border-radius:5px; cursor:pointer; font-size:16px;">
+                Send Message
+            </button>
+        </form>
+    </div>
+
+    <!-- Footer -->
+    <div style="background-color:#333; color:white; text-align:center; padding:15px; position:fixed; bottom:0; width:100%;">
+        <p style="margin:0;">&copy; 2025 My Website | All Rights Reserved</p>
+    </div>
+
+</body>
+{% endblock %}
+        
